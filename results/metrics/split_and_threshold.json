@@ -1,0 +1,8 @@
+{
+  "threshold_usd": 179850.0,
+  "rule": "high_value = 1 if median_house_value >= training median",
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "train_positive_rate": 0.5,
+  "test_positive_rate": 0.49660852713178294
+}

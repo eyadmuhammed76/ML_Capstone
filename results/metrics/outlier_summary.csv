@@ -1,0 +1,10 @@
+feature,lower_fence,upper_fence,n_outliers,percent_outliers
+longitude,-127.48,-112.33,0,0.0
+latitude,28.26,43.38,0,0.0
+housing_median_age,-10.5,65.5,0,0.0
+total_rooms,-1102.62,5698.38,1287,6.24
+total_bedrooms,-230.5,1173.5,1271,6.22
+population,-620.0,3132.0,1196,5.79
+households,-207.5,1092.5,1220,5.91
+median_income,-0.71,8.01,681,3.3
+median_house_value,-98087.5,482412.5,1071,5.19

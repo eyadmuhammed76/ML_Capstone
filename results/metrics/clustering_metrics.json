@@ -1,0 +1,32 @@
+{
+  "model": "KMeans",
+  "selected_K": 3,
+  "knee_estimate": 3,
+  "inertia": 89564.7418790309,
+  "silhouette_score_full_data": 0.31894846953601313,
+  "n_init": 10,
+  "random_state": 42,
+  "features": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income"
+  ],
+  "n_samples": 20640,
+  "silhouette_by_K_sample5000": {
+    "1": null,
+    "2": 0.4280762996499643,
+    "3": 0.32054116751251666,
+    "4": 0.31619549314163864,
+    "5": 0.2890230911326843,
+    "6": 0.25509725434711317,
+    "7": 0.2515356439703552,
+    "8": 0.2564336952440594,
+    "9": 0.24012830392642995,
+    "10": 0.2412827857812927
+  }
+}

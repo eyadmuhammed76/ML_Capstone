@@ -1,0 +1,13 @@
+{
+  "model": "LinearRegression",
+  "MSE": 4778547424.025954,
+  "RMSE": 69127.03829924983,
+  "R2": 0.6353392335238193,
+  "train_R2": 0.6582199160539229,
+  "baseline_mean_RMSE": 114485.63543099792,
+  "n_test": 4128,
+  "n_train": 16512,
+  "diagnostic_below_cap_RMSE": 61232.02571101048,
+  "diagnostic_below_cap_R2": 0.6089752346173887,
+  "negative_predictions": 10
+}

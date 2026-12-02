@@ -1,0 +1,22 @@
+{
+  "rows": 20640,
+  "columns": 10,
+  "numerical_features": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income"
+  ],
+  "categorical_features": [
+    "ocean_proximity"
+  ],
+  "missing_values": {
+    "total_bedrooms": 207
+  },
+  "duplicated_records": 0,
+  "source_url": "https://raw.githubusercontent.com/ageron/handson-ml2/master/datasets/housing/housing.csv"
+}

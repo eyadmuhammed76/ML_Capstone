@@ -1,0 +1,2 @@
+# Only needed to re-generate project_report.pdf with tools/make_report.py
+reportlab>=4.0
